@@ -1,16 +1,17 @@
-## Hi there 👋
+## Hi, I'm zengjiahao-1322
 
-<!--
-**zengjiahao-1322/zengjiahao-1322** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent Security Researcher focused on open-source vulnerability discovery and responsible disclosure.
 
-Here are some ideas to get you started:
+![Advisories](https://img.shields.io/badge/GHSA_Advisories-3-blue?style=flat-square)
+![High](https://img.shields.io/badge/High-1-orange?style=flat-square)
+![Medium](https://img.shields.io/badge/Medium-2-yellow?style=flat-square)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+---
+
+### Published Security Advisories
+
+| Date | Repository | Advisory | Severity | CWE | Summary |
+| :--- | :--- | :--- | :---: | :--- | :--- |
+| 2026-12-12 | [coaxk/subarr](https://github.com/coaxk/subarr) | [GHSA-ph8w-3jp4-fv54](https://github.com/coaxk/subarr/security/advisories/GHSA-ph8w-3jp4-fv54) | ![Medium](https://img.shields.io/badge/Medium-yellow?style=flat-square) | CWE-1333 | Quadratic-time regex (ReDoS) in subtitle cue sanitising stalls server during existing-subtitle audit |
+| 2026-10-31 | [alexbates/Tamari](https://github.com/alexbates/Tamari) | [GHSA-x79x-fxww-v73p](https://github.com/alexbates/Tamari/security/advisories/GHSA-x79x-fxww-v73p) | ![High](https://img.shields.io/badge/High-orange?style=flat-square) | CWE-1333 | Unauthenticated ReDoS in email validation via registration endpoint |
+| 2026-10-28 | [beenuar/AiSOC](https://github.com/beenuar/AiSOC) | [GHSA-9m2j-23jf-gg3p](https://github.com/beenuar/AiSOC/security/advisories/GHSA-9m2j-23jf-gg3p) | ![Medium](https://img.shields.io/badge/Medium-yellow?style=flat-square) | CWE-1333 | ReDoS in phishing header analysis causes API-wide request blocking |
